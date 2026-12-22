@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Respaldo Drive — Tus fotos, imágenes y videos en tu Google Drive</title>
+  <meta name="description" content="Respaldo Drive copia automáticamente las fotos de la cámara, las imágenes descargadas o recibidas y los videos MP4 de tu teléfono Android a tu propio Google Drive.">
+  <meta name="theme-color" content="#14181C">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Respaldo Drive, inicio">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span>Respaldo Drive</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="terminos.html">Términos</a>
+        <a href="mailto:25105238@uniq.edu.pe">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <p class="eyebrow">Aplicación personal de respaldo · Android + Google Drive</p>
+        <h1>Tus fotos, imágenes y videos, guardados solos en tu Google Drive.</h1>
+        <p class="lead">
+          <strong>Respaldo Drive</strong> revisa tu teléfono cada 30 minutos y copia lo nuevo a
+          tres carpetas de tu propio Drive: <strong>FOTOS</strong>, <strong>IMÁGENES</strong> y
+          <strong>VIDEOS</strong>. Nunca borra nada: solo sube lo que falta o cambió.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#que-respalda">Ver qué respalda</a>
+          <a class="btn btn-ghost" href="privacidad.html">Política de privacidad</a>
+        </div>
+        <ul class="hero-facts">
+          <li><span class="num">01</span> Solo lectura del teléfono</li>
+          <li><span class="num">02</span> Sin servidores propios</li>
+          <li><span class="num">03</span> Sin publicidad</li>
+        </ul>
+      </div>
+
+      <aside class="folder-card" aria-label="Carpetas de destino en Google Drive">
+        <p class="path"><span class="dot" aria-hidden="true"></span>Google Drive /</p>
+        <ul class="folder-list">
+          <li>
+            <span class="tag">FOTOS</span>
+            <span>Fotos de la cámara<small>DCIM/Camera</small></span>
+          </li>
+          <li>
+            <span class="tag">IMÁGENES</span>
+            <span>Pictures, capturas, descargas y WhatsApp<small>jpg, png, webp, gif, heic…</small></span>
+          </li>
+          <li>
+            <span class="tag">VIDEOS</span>
+            <span>Todos los MP4<small>DCIM, Pictures, Download, WhatsApp, VidMate…</small></span>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="section" id="que-respalda">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">01 — Qué respalda</p>
+          <h2>Tres carpetas, tres tipos de archivo.</h2>
+          <p>
+            Cada archivo va a la carpeta que le corresponde. Si un nombre se repite entre orígenes,
+            se conserva en subcarpetas separadas para no perder nada.
+          </p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <p class="kicker">FOTOS/</p>
+            <h3>Solo fotos de la cámara</h3>
+            <p>Lo que tomas con la cámara del teléfono:</p>
+            <ul>
+              <li>Origen: <code>DCIM/Camera</code></li>
+              <li>Extensiones: jpg, jpeg, png, webp, gif, heic, heif, bmp, tif, tiff, avif</li>
+              <li>Excluye archivos en papelera (<code>.trashed-*</code>) y miniaturas</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <p class="kicker">IMÁGENES/</p>
+            <h3>Imágenes descargadas o recibidas</h3>
+            <p>Todo en formato png/jpg y similares, organizado por origen:</p>
+            <ul>
+              <li><code>Pictures/</code> (incluye <code>Screenshots/</code>)</li>
+              <li><code>Download/</code></li>
+              <li><code>WhatsApp/</code> y <code>WhatsApp Business/</code></li>
+              <li><code>DCIM/&lt;carpeta&gt;/</code>: CamScanner, Facebook, QwenChat, etc.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <p class="kicker">VIDEOS/</p>
+            <h3>Todos los MP4</h3>
+            <p>Cualquier video en formato MP4, con una subcarpeta por origen:</p>
+            <ul>
+              <li><code>DCIM/</code>, <code>Pictures/</code>, <code>Download/</code>, <code>Movies/</code>, <code>Recordings/</code></li>
+              <li><code>WhatsApp/</code>, <code>WhatsApp Business/</code>, <code>WhatsApp Clon/</code></li>
+              <li><code>VidMate/</code>, <code>Viral Promocionales/</code></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">02 — Cómo funciona</p>
+          <h2>Subida directa del teléfono a tu Drive.</h2>
+        </div>
+
+        <ol class="steps">
+          <li>
+            <div>
+              <h3>Autorizas con tu cuenta de Google</h3>
+              <p>La autorización se hace con OAuth 2.0 y el permiso de Google Drive. Solo la primera vez.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Se revisan tus carpetas de medios</h3>
+              <p>El teléfono lee las fotos de la cámara, las imágenes de Pictures/Download/WhatsApp y los videos MP4. No modifica ni borra archivos locales.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Se sube lo nuevo cada 30 minutos</h3>
+              <p>Cada ciclo usa <code>rclone copy</code>: si el archivo ya está igual en Drive, se salta; si es nuevo o cambió, se sube.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Lo ves en FOTOS, IMÁGENES y VIDEOS</h3>
+              <p>Las carpetas están en la raíz de tu Google Drive y se pueden abrir desde la app de Drive en cualquier dispositivo.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="datos">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">03 — Tus datos</p>
+          <h2>Tu Drive, tus archivos, tu permiso.</h2>
+        </div>
+
+        <div class="callout">
+          <p><strong>Qué se lee:</strong> los archivos multimedia del teléfono (fotos, imágenes y videos) y tu Google Drive mediante la API de Google Drive.</p>
+          <p><strong>Para qué:</strong> únicamente copiar esos archivos a tu propio Google Drive. No hay servidores propios, no hay publicidad y no se vende ni comparte información con terceros.</p>
+          <p><strong>Limitación de uso:</strong> el uso que Respaldo Drive hace de la información recibida de las API de Google cumple con la Política de datos de usuario de los servicios de la API de Google, incluidos los requisitos de uso limitado.</p>
+          <p><strong>Control:</strong> puedes revocar el acceso en cualquier momento desde tu cuenta de Google (myaccount.google.com/permissions) y borrar archivos directamente en Drive.</p>
+        </div>
+
+        <p style="margin-top:22px">
+          <a class="btn btn-ghost" href="privacidad.html">Leer la política de privacidad completa</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">04 — Contacto</p>
+          <h2>¿Dudas o soporte?</h2>
+          <p>Escribe a <a href="mailto:25105238@uniq.edu.pe">25105238@uniq.edu.pe</a> y te respondo.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong style="color: var(--ink)">Respaldo Drive</strong><br>
+        Aplicación personal de respaldo para Android.<br>
+        Quillabamba, Perú · 2026
+      </div>
+      <div class="links">
+        <a href="index.html">Inicio</a>
+        <a href="privacidad.html">Política de privacidad</a>
+        <a href="terminos.html">Términos del servicio</a>
+        <a href="mailto:25105238@uniq.edu.pe">25105238@uniq.edu.pe</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

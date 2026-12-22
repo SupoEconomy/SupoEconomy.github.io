@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad — Respaldo Drive</title>
+  <meta name="description" content="Política de privacidad de Respaldo Drive: qué datos accede, cómo los usa, cuánto los conserva y cómo eliminarlos o revocar el acceso.">
+  <meta name="theme-color" content="#14181C">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Respaldo Drive, inicio">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span>Respaldo Drive</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="privacidad.html" aria-current="page">Privacidad</a>
+        <a href="terminos.html">Términos</a>
+        <a href="mailto:25105238@uniq.edu.pe">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <p class="eyebrow">Documento legal</p>
+    <h1>Política de privacidad</h1>
+    <p class="meta">Respaldo Drive · Última actualización: 21 de diciembre de 2026</p>
+
+    <div class="toc">
+      <p>Contenido</p>
+      <ol>
+        <li><a href="#responsable">Responsable</a></li>
+        <li><a href="#datos">Datos y permisos a los que accede la aplicación</a></li>
+        <li><a href="#uso">Cómo se usan los datos</a></li>
+        <li><a href="#uso-limitado">Uso limitado de datos de usuario de Google</a></li>
+        <li><a href="#almacenamiento">Almacenamiento y retención</a></li>
+        <li><a href="#eliminacion">Eliminación de datos y revocación del acceso</a></li>
+        <li><a href="#comparticion">Compartición con terceros</a></li>
+        <li><a href="#seguridad">Seguridad</a></li>
+        <li><a href="#menores">Menores de edad</a></li>
+        <li><a href="#cambios">Cambios en esta política</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#permisos">Permisos de Google utilizados</a></li>
+      </ol>
+    </div>
+
+    <p>
+      Esta política describe cómo <strong>Respaldo Drive</strong> ("la aplicación") accede, usa y protege
+      la información cuando respalda fotos, imágenes y videos de un teléfono Android en Google Drive.
+    </p>
+
+    <h2 id="responsable">1. Responsable</h2>
+    <p>
+      Respaldo Drive es una aplicación personal desarrollada por Diego Orlando Supo Mamani
+      (Quillabamba, Perú). Correo de contacto: <a href="mailto:25105238@uniq.edu.pe">25105238@uniq.edu.pe</a>.
+    </p>
+
+    <h2 id="datos">2. Datos y permisos a los que accede la aplicación</h2>
+    <h3>2.1. Archivos multimedia del dispositivo</h3>
+    <p>La aplicación lee los archivos de las siguientes ubicaciones del teléfono:</p>
+    <ul>
+      <li><code>/sdcard/DCIM/Camera</code> — fotos tomadas con la cámara (van a <code>FOTOS/</code>).</li>
+      <li><code>/sdcard/Pictures</code> y <code>/sdcard/Pictures/Screenshots</code> — imágenes y capturas de pantalla.</li>
+      <li><code>/sdcard/Download</code> — imágenes descargadas.</li>
+      <li>Carpetas de medios de WhatsApp y WhatsApp Business (<code>WhatsApp Images</code>, <code>WhatsApp Business Images</code>, y videos MP4).</li>
+      <li>Otras subcarpetas de <code>/sdcard/DCIM</code> y carpetas multimedia para videos MP4 (<code>Movies</code>, <code>Recordings</code>, <code>VidMate</code>, <code>VIDEOS #Viral PROMOCIONALES</code>).</li>
+    </ul>
+    <p>
+      La aplicación <strong>no modifica, no mueve y no borra</strong> archivos del teléfono: solo los lee
+      para copiarlos.
+    </p>
+
+    <h3>2.2. Tu cuenta de Google Drive</h3>
+    <p>
+      Cuando autorizas la aplicación con tu cuenta de Google, se concede el permiso
+      <code>https://www.googleapis.com/auth/drive</code>. Se usa únicamente para:
+    </p>
+    <ul>
+      <li>Crear las carpetas <code>FOTOS</code>, <code>IMÁGENES</code> y <code>VIDEOS</code> (y sus subcarpetas) en la raíz de tu Google Drive.</li>
+      <li>Subir (crear) los archivos nuevos o actualizados en esas carpetas.</li>
+      <li>Comprobar qué archivos ya existen para no volver a subirlos.</li>
+    </ul>
+    <p>
+      La aplicación no lee ni descarga tus archivos de Drive a otros lugares, no los comparte y no los
+      elimina.
+    </p>
+
+    <h3>2.3. Credenciales de autorización</h3>
+    <p>
+      El token de acceso y de renovación de Google (OAuth 2.0) se guarda únicamente en el
+      almacenamiento local del dispositivo, en el archivo de configuración de rclone
+      (<code>/data/local/tmp/androidharness-scratch/rclone/rclone.conf</code>) con permisos
+      restringidos (solo el usuario del sistema correspondiente).
+    </p>
+
+    <h3>2.4. Datos que NO se recopilan</h3>
+    <ul>
+      <li>No se recopila tu nombre, correo electrónico, número de teléfono, contactos ni mensajes.</li>
+      <li>No se accede a la cámara, al micrófono, a la ubicación ni al historial de navegación.</li>
+      <li>No se usa ningún servicio de análisis ni de publicidad.</li>
+    </ul>
+
+    <h2 id="uso">3. Cómo se usan los datos</h2>
+    <ul>
+      <li>Los archivos se copian <strong>directamente del teléfono a la cuenta de Google Drive del propio usuario</strong> mediante la API de Google Drive (HTTPS).</li>
+      <li>La aplicación no tiene servidor propio: no se envían archivos ni datos a servidores del desarrollador ni a terceros.</li>
+      <li>Los archivos se usan solo para el respaldo. No se analiza su contenido, no se indexan y no se usan para publicidad.</li>
+      <li>Los registros locales (<code>sync.log</code>) solo contienen nombres de archivo, fechas y resultado de las operaciones, y se guardan en el propio dispositivo.</li>
+    </ul>
+
+    <h2 id="uso-limitado">4. Uso limitado de datos de usuario de Google</h2>
+    <p>
+      El uso que Respaldo Drive hace de la información recibida de las API de Google cumple con la
+      Política de Datos de Usuario de los Servicios de la API de Google, incluidos los requisitos de
+      Uso Limitado.
+    </p>
+    <p class="en">
+      The use of information received from Google APIs will adhere to the Google API Services User
+      Data Policy, including the Limited Use requirements.
+    </p>
+    <p>En particular:</p>
+    <ul>
+      <li>Los datos obtenidos de Google solo se usan para prestar la función de respaldo visible para el usuario.</li>
+      <li>No se transfieren a terceros salvo que sea necesario para prestar o mejorar esa función, o por cumplimiento legal.</li>
+      <li>No se usan para publicidad, ni para determinar solvencia, ni para venderlas a intermediarios de datos.</li>
+      <li>No se usan para entrenar modelos de inteligencia artificial.</li>
+      <li>No se permite que personas lean esa información, salvo por seguridad, cumplimiento legal o con tu consentimiento.</li>
+    </ul>
+
+    <h2 id="almacenamiento">5. Almacenamiento y retención</h2>
+    <ul>
+      <li><strong>Archivos respaldados:</strong> se almacenan en la cuenta de Google Drive del usuario, bajo su control, hasta que el usuario decida borrarlos.</li>
+      <li><strong>Credenciales OAuth:</strong> se conservan en el dispositivo mientras la autorización esté activa (se renuevan automáticamente).</li>
+      <li><strong>Registros:</strong> el archivo <code>sync.log</code> guarda los últimos ciclos de respaldo en el dispositivo; se rota cuando supera 5 MB.</li>
+      <li>No existe ningún otro almacenamiento, ni en servidores del desarrollador ni de terceros.</li>
+    </ul>
+
+    <h2 id="eliminacion">6. Eliminación de datos y revocación del acceso</h2>
+    <p>Puedes eliminar los datos y cortar el acceso cuando quieras:</p>
+    <ol>
+      <li><strong>Revocar el acceso de la aplicación:</strong> entra en <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a> con tu cuenta de Google, busca "Respaldo Drive" y pulsa "Quitar acceso". Desde ese momento la aplicación no puede acceder a tu Google Drive.</li>
+      <li><strong>Borrar las credenciales locales:</strong> elimina el archivo <code>/data/local/tmp/androidharness-scratch/rclone/rclone.conf</code> en el dispositivo (y la carpeta <code>rclone</code> si lo deseas).</li>
+      <li><strong>Borrar los archivos respaldados:</strong> elimina las carpetas <code>FOTOS</code>, <code>IMÁGENES</code> o <code>VIDEOS</code> directamente desde Google Drive o la app de Google Drive.</li>
+      <li><strong>Borrar los registros:</strong> elimina el archivo <code>/data/local/tmp/androidharness-scratch/rclone/sync.log</code>.</li>
+    </ol>
+    <p>Los archivos en Google Drive también se rigen por las políticas de privacidad de Google.</p>
+
+    <h2 id="comparticion">7. Compartición con terceros</h2>
+    <ul>
+      <li>No se venden, alquilan ni comparten datos con terceros.</li>
+      <li>No se comparte información con anunciantes ni con corredores de datos.</li>
+      <li>Los únicos destinatarios de los archivos son los servidores de Google (Google Drive), como proveedor del servicio de almacenamiento elegido por el usuario.</li>
+      <li>No se realizan transferencias internacionales de datos por parte del desarrollador, porque no existe servidor propio.</li>
+    </ul>
+
+    <h2 id="seguridad">8. Seguridad</h2>
+    <ul>
+      <li>Todas las comunicaciones con Google se realizan por HTTPS (TLS).</li>
+      <li>El token de OAuth se guarda solo en el dispositivo, con permisos de archivo restrictivos.</li>
+      <li>La aplicación no expone ningún servicio de red propio.</li>
+      <li>Ninguna medida es 100 % infalible, pero no existe un servidor central donde puedan filtrarse tus datos.</li>
+    </ul>
+
+    <h2 id="menores">9. Menores de edad</h2>
+    <p>
+      Respaldo Drive no está dirigida a menores de 13 años y no recopila intencionalmente información
+      de menores.
+    </p>
+
+    <h2 id="cambios">10. Cambios en esta política</h2>
+    <p>
+      Cualquier cambio se publicará en esta misma página con la fecha de actualización indicada al
+      inicio del documento. El uso continuado de la aplicación después de la publicación implica la
+      aceptación de la versión actualizada.
+    </p>
+
+    <h2 id="contacto">11. Contacto</h2>
+    <p>
+      Para dudas, solicitudes o reclamos sobre privacidad: <a href="mailto:25105238@uniq.edu.pe">25105238@uniq.edu.pe</a>.
+    </p>
+
+    <h2 id="permisos">12. Permisos de Google utilizados</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Permiso (scope)</th>
+            <th>Qué permite</th>
+            <th>Para qué se usa</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>https://www.googleapis.com/auth/drive</code></td>
+            <td>Ver, editar, crear y eliminar todos los archivos de Google Drive a los que tengas acceso.</td>
+            <td>Solo crear las carpetas FOTOS, IMÁGENES y VIDEOS y subir los archivos del teléfono a esas carpetas. La aplicación no borra archivos.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note">
+      Volver a <a href="index.html">Inicio</a> · Leer los <a href="terminos.html">Términos del servicio</a>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong style="color: var(--ink)">Respaldo Drive</strong><br>
+        Aplicación personal de respaldo para Android.<br>
+        Quillabamba, Perú · 2026
+      </div>
+      <div class="links">
+        <a href="index.html">Inicio</a>
+        <a href="privacidad.html">Política de privacidad</a>
+        <a href="terminos.html">Términos del servicio</a>
+        <a href="mailto:25105238@uniq.edu.pe">25105238@uniq.edu.pe</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
